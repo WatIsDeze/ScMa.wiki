@@ -1,4 +1,5 @@
-## Old-School entities: _/newent type_idx attr1 attr2 attr3 attr4 attr5
+## Old-School entities: 
+_/newent type_idx attr1 attr2 attr3 attr4 attr5
 This became, quite annoying since it limits us to a certain set of attributes and remembering all of them? Or having to make a mapname.cfg to just load in your mapmodels or textures for the proper index? I don't think so...
 
 ## New-School entities:
