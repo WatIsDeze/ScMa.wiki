@@ -4,7 +4,7 @@ As of yet I have no single clue how to properly write a Wiki, but here it goes.
 # How to install?:
 
 ## Linux:
-Open a command line, go to the project's root folder and create a build folder with a name of your choosing. Go into this folder using cd. then do (linux or osx) cmake -G'Unix Makefiles' ../src or (osx only) cmake -GXcode ../src. Then build cmake --build .
+Open a command line, go to the project's root folder and create a build folder with a name of your choosing. Go into this folder using cd. then do (linux or osx) cmake -G'Unix Makefiles' ../src or (osx only) cmake -GXcode ../src. **Generate the make file, it may complain about not having found SDL2, just try again and it'll work.** Then build cmake --build .
 
 ## OsX:
 Open a command line, go to the project's src folder and do **ccmake .** if you wish to change settings(currently SERVER OFF is better.) Generate the make file, it may complain about not having found SDL2, just **try again** and it'll work.
