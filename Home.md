@@ -13,7 +13,7 @@ Required packages for Debian based systems. (And likely similar names on Arch or
 * libsdl2-mixer-dev 
 * libsdl2-image-dev
 * libpng-dev
-* libtiff5-dev
+* libtiff-dev
 * libjpeg-dev
 *
 
