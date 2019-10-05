@@ -12,6 +12,10 @@ Required packages for Debian based systems. (And likely similar names on Arch or
 * libsdl2-ttf-dev
 * libsdl2-mixer-dev 
 * libsdl2-image-dev
+* libpng-dev
+* libtiff5-dev
+* libjpeg-dev
+*
 
 
 Open a terminal command line, go to the project's root folder and create a build folder with a name of your choosing. Go into this folder using cd. then do (linux or osx) cmake -G'Unix Makefiles' ../src or (osx only) cmake -GXcode ../src. **Generate the make file, it may complain about not having found SDL2, just try again and it'll work.** Then build cmake --build .
