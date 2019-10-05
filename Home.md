@@ -4,7 +4,14 @@ As of yet I have no single clue how to properly write a Wiki, but here it goes.
 # How to install?:
 
 ## Linux:
-Open a command line, go to the project's root folder and create a build folder with a name of your choosing. Go into this folder using cd. then do (linux or osx) cmake -G'Unix Makefiles' ../src or (osx only) cmake -GXcode ../src. **Generate the make file, it may complain about not having found SDL2, just try again and it'll work.** Then build cmake --build .
+Required packages (Linux Mint 19.2, and probably most other Debian based distros using sudo apt-get install): 
+* build-essential
+* libsdl2-dev
+* libsdl2-ttf-dev
+* libsdl2-mixer-dev 
+* libsdl2-image-dev
+
+Open a terminal command line, go to the project's root folder and create a build folder with a name of your choosing. Go into this folder using cd. then do (linux or osx) cmake -G'Unix Makefiles' ../src or (osx only) cmake -GXcode ../src. **Generate the make file, it may complain about not having found SDL2, just try again and it'll work.** Then build cmake --build .
 
 Your binary file will now be located in the folder where src is located, and can be booted by executing schizomania_unix.sh
 
